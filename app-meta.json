@@ -1,1 +1,1 @@
-{"version":"1.0.83","build":84,"file":"insole-app-v1.0.83-84-0fde13b94ae2.apk","size":18795795,"sha256":"0fde13b94ae2be9edbd2d994eb88b01d87208df68cd2b450cce4d6b77811d19a","notes":"设置新增 8 通道和 16 通道鞋垫选择。按型号搜索蓝牙，压力解包、三维热图、健康与校准表和 CSV 随所选型号切换。","published_at":"2026-12-02T11:21:30.8473915Z"}
+{"version":"1.0.84","build":85,"file":"insole-app-v1.0.84-85-30175a3daedb.apk","size":18795795,"sha256":"30175a3daedb2db9ba04273c8a7d79fe18deeb1fd515e07acf251de42cd131f9","notes":"设置里的 8 通道和 16 通道按钮改用模式切换样式，移至正常200和节能100下方。恢复原有固件升级入口。","published_at":"2026-12-02T11:30:52.2766161Z"}
