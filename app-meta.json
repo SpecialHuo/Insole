@@ -1,1 +1,1 @@
-{"version":"1.0.84","build":85,"file":"insole-app-v1.0.84-85-30175a3daedb.apk","size":18795795,"sha256":"30175a3daedb2db9ba04273c8a7d79fe18deeb1fd515e07acf251de42cd131f9","notes":"设置里的 8 通道和 16 通道按钮改用模式切换样式，移至正常200和节能100下方。恢复原有固件升级入口。","published_at":"2026-12-02T11:30:52.2766161Z"}
+{"version":"1.0.85","build":86,"file":"insole-app-v1.0.85-86-2335e449afc8.apk","size":18795795,"sha256":"2335e449afc8296a1b74aee9b93a64ac6259c826f4f17e5733f9a9a4decdbac9","notes":"设置中的通道选择沿用模式切换样式。8 路和 16 路固件分别读取独立清单，升级前核对镜像板型。","published_at":"2026-12-02T11:39:49.9161723Z"}
