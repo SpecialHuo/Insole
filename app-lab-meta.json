@@ -1,1 +1,1 @@
-{"version":"1.0.101","build":102,"file":"insole-app-lab-v1.0.101-102-bb672d96abb9.apk","size":19009019,"sha256":"bb672d96abb98a260c9b57397d35ad07d4ddcced97c2350d0a57d9f2c682e2b4","notes":"","published_at":"2026-12-14T00:54:58.1620860Z"}
+{"version":"1.0.102","build":103,"file":"insole-app-lab-v1.0.102-103-bedeca260435.apk","size":19008935,"sha256":"bedeca260435410799bd4b83c3a78a2846af697e519490abb79ed50c925a58ab","notes":"帕金森实验复用正式实验页，TUG 使用原有按钮区与指标栏。问卷上传后检查四份 CSV，检查通过并关闭后清空页面状态。","published_at":"2026-12-14T06:40:18.0527432Z"}
