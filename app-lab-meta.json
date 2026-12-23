@@ -1,1 +1,1 @@
-{"version":"1.0.112","build":113,"file":"insole-app-lab-v1.0.112-113-7e580d71711a.apk","size":19272763,"sha256":"7e580d71711a214b7165b06ad44767b5e659620bf5bfabe16fc6a55009a20a3b","notes":"动捕支持成对使用 8 路或 16 路鞋。腰部和双腕请一起升级到 v0.1.5-mocap，升级时关闭双鞋。五节点 IMU 校准时保持静止约 8 秒，等待全部节点确认。","published_at":"2026-12-21T12:19:23.2713827Z"}
+{"version":"1.0.113","build":114,"file":"insole-app-lab-v1.0.113-114-28322c4bff7f.apk","size":19207083,"sha256":"28322c4bff7fea60549330dfa5b7a16a00c5bfc83aab2b9a59ba9d82666cde49","notes":"","published_at":"2026-12-23T06:59:08.9188375Z"}
