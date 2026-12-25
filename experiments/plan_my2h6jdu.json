@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "plan_my2h6jdu",
+  "profile": "experiment_7",
+  "name": "双侧时长相位",
+  "version": 1,
+  "enabled": true,
+  "flow": [
+    {
+      "type": "baseline",
+      "steps": 100
+    },
+    {
+      "type": "rest",
+      "minutes": 1
+    },
+    {
+      "type": "sine",
+      "adaptSeconds": 30,
+      "initialPhase": "random",
+      "order": "fixed",
+      "blockSize": 1,
+      "periodSteps": 240,
+      "amplitudePercent": 20,
+      "items": [
+        {
+          "id": "BA150_IC",
+          "phase": "start",
+          "pulseMs": 150
+        },
+        {
+          "id": "BA150_HO",
+          "phase": "mid",
+          "pulseMs": 150
+        },
+        {
+          "id": "BA150_TO",
+          "phase": "end",
+          "pulseMs": 150
+        },
+        {
+          "id": "BA200_IC",
+          "phase": "start",
+          "pulseMs": 200
+        },
+        {
+          "id": "BA200_HO",
+          "phase": "mid",
+          "pulseMs": 200
+        },
+        {
+          "id": "BA200_TO",
+          "phase": "end",
+          "pulseMs": 200
+        },
+        {
+          "id": "BA250_IC",
+          "phase": "start",
+          "pulseMs": 250
+        },
+        {
+          "id": "BA250_HO",
+          "phase": "mid",
+          "pulseMs": 250
+        },
+        {
+          "id": "BA250_TO",
+          "phase": "end",
+          "pulseMs": 250
+        },
+        {
+          "id": "BA300_IC",
+          "phase": "start",
+          "pulseMs": 300
+        },
+        {
+          "id": "BA300_HO",
+          "phase": "mid",
+          "pulseMs": 300
+        },
+        {
+          "id": "BA300_TO",
+          "phase": "end",
+          "pulseMs": 300
+        }
+      ],
+      "foot": "both",
+      "region": "all"
+    },
+    {
+      "type": "rest",
+      "minutes": 2
+    }
+  ]
+}
