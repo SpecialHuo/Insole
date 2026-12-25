@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "parkinson",
+  "name": "帕金森实验",
+  "version": 1,
+  "enabled": true,
+  "profile": "parkinson",
+  "flow": [
+    {
+      "type": "tug"
+    },
+    {
+      "type": "rest",
+      "minutes": 1
+    },
+    {
+      "type": "walkPair",
+      "oneWayMeters": 10,
+      "order": "random"
+    },
+    {
+      "type": "survey"
+    }
+  ]
+}

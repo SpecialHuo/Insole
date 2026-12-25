@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "id": "experiment_2",
+  "name": "实验二",
+  "version": 1,
+  "enabled": true,
+  "profile": "experiment_2",
+  "flow": [
+    {
+      "type": "baseline",
+      "steps": 100
+    },
+    {
+      "type": "rest",
+      "minutes": 2
+    },
+    {
+      "type": "sine",
+      "order": "random",
+      "initialPhase": "balanced",
+      "blockSize": 6,
+      "adaptSeconds": 30,
+      "amplitudePercent": 20,
+      "periodSteps": 240,
+      "items": [
+        {
+          "id": "S01",
+          "pulseMs": 150,
+          "phase": "start"
+        },
+        {
+          "id": "S02",
+          "pulseMs": 150,
+          "phase": "end"
+        },
+        {
+          "id": "S03",
+          "pulseMs": 150,
+          "phase": "mid"
+        },
+        {
+          "id": "S04",
+          "pulseMs": 200,
+          "phase": "start"
+        },
+        {
+          "id": "S05",
+          "pulseMs": 200,
+          "phase": "end"
+        },
+        {
+          "id": "S06",
+          "pulseMs": 200,
+          "phase": "mid"
+        },
+        {
+          "id": "S07",
+          "pulseMs": 250,
+          "phase": "start"
+        },
+        {
+          "id": "S08",
+          "pulseMs": 250,
+          "phase": "end"
+        },
+        {
+          "id": "S09",
+          "pulseMs": 250,
+          "phase": "mid"
+        },
+        {
+          "id": "S10",
+          "pulseMs": 300,
+          "phase": "start"
+        },
+        {
+          "id": "S11",
+          "pulseMs": 300,
+          "phase": "end"
+        },
+        {
+          "id": "S12",
+          "pulseMs": 300,
+          "phase": "mid"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "minutes": 2
+    }
+  ]
+}

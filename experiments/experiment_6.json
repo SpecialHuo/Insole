@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "experiment_6",
+  "name": "实验六",
+  "version": 1,
+  "enabled": true,
+  "profile": "experiment_6",
+  "flow": [
+    {
+      "type": "eventPulse",
+      "order": "unused",
+      "events": [
+        "EIC",
+        "EHO",
+        "ETO"
+      ],
+      "pulseMs": 250,
+      "seconds": 120
+    },
+    {
+      "type": "rest",
+      "minutes": 1
+    }
+  ]
+}

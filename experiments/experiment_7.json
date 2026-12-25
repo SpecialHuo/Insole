@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "experiment_7",
+  "name": "实验七",
+  "version": 1,
+  "enabled": true,
+  "profile": "experiment_7",
+  "flow": [
+    {
+      "type": "baseline",
+      "steps": 100
+    },
+    {
+      "type": "rest",
+      "minutes": 2
+    },
+    {
+      "type": "sine",
+      "order": "random",
+      "initialPhase": "random",
+      "blockSize": 1,
+      "adaptSeconds": 30,
+      "amplitudePercent": 20,
+      "periodSteps": 240,
+      "pulseMs": 200,
+      "phase": "end",
+      "region": "all",
+      "items": [
+        {
+          "id": "LEFT",
+          "foot": "left"
+        },
+        {
+          "id": "RIGHT",
+          "foot": "right"
+        },
+        {
+          "id": "BOTH",
+          "foot": "both"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "minutes": 2
+    }
+  ]
+}

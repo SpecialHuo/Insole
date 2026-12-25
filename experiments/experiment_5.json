@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "experiment_5",
+  "name": "实验五",
+  "version": 1,
+  "enabled": true,
+  "profile": "experiment_5",
+  "flow": [
+    {
+      "type": "baseline",
+      "steps": 100
+    },
+    {
+      "type": "rest",
+      "minutes": 2
+    },
+    {
+      "type": "sine",
+      "order": "random",
+      "initialPhase": "balanced",
+      "blockSize": 1,
+      "adaptSeconds": 30,
+      "amplitudePercent": 20,
+      "periodSteps": 240,
+      "pulseMs": 200,
+      "phase": "end",
+      "items": [
+        {
+          "id": "FRONT",
+          "region": "front"
+        },
+        {
+          "id": "MIDDLE",
+          "region": "middle"
+        },
+        {
+          "id": "REAR",
+          "region": "rear"
+        },
+        {
+          "id": "ALL",
+          "region": "all"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "minutes": 2
+    }
+  ]
+}
