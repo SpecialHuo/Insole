@@ -3,7 +3,7 @@
   "id": "plan_my2h6jdu",
   "profile": "experiment_7",
   "name": "双侧时长相位",
-  "version": 1,
+  "version": 2,
   "enabled": true,
   "flow": [
     {
@@ -18,7 +18,7 @@
       "type": "sine",
       "adaptSeconds": 30,
       "initialPhase": "random",
-      "order": "fixed",
+      "order": "random",
       "blockSize": 1,
       "periodSteps": 240,
       "amplitudePercent": 20,
