@@ -1,1 +1,1 @@
-{"version":"v0.7.75","file":"firmware.bin","size":1286720,"crc32":"7428E540"}
+{"version":"v0.7.77","file":"firmware.bin","size":1291040,"crc32":"DF4EA777","sha256":"459a5fbcc0bd419e7e0474ab34ddecd706ed4ced19a1c10cda2b4d57cc67f8db","delta":{"format":"CP01","file":"firmware.cp01","size":476082,"sha256":"6927e58d0e0cb96c685353633edd913ba39e9565d26cf5a551f6fd8e50963c78","baseVersion":"v0.7.75","baseSize":1286720,"baseSha256":"be3d89bb7559fe587f9484d330bee14582af4b84ea5971c473d5cfb42ca2be0c"}}
