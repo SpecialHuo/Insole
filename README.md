@@ -13,7 +13,3 @@
 | 实验方案 | [experiments](experiments/) | [manifest.json](experiments/manifest.json) |
 
 请在 App 内选择与硬件一致的型号进行固件升级。每个产品的清单与安装文件存放在同一目录。基准版本和文件摘要匹配时，App 可使用 `.cp01` 差分包。手动安装 Android 应用请使用完整 APK。
-
-## 历史文件
-
-[archive](archive/) 保留[旧版手机端](archive/app/)、[旧版 16 路固件](archive/16ch/)、[8 路诊断固件](archive/8ch-diagnostics/)和[五节点系统](archive/five-node/)。当前 App 不从归档目录读取更新。
