@@ -1,1 +1,1 @@
-{"version":"v0.1.15-mocap","file":"firmware-mocap.bin","size":1130720,"crc32":"DCF71EE4","hardware":"mocap_s3_idf"}
+{"version":"v0.1.17-mocap","file":"firmware-mocap.bin","size":1135456,"crc32":"690DA60D","sha256":"6520a634f0f8179f7532c51efdb14df1024f2893f1735c217c67f8b727d46409","hardware":"mocap_s3_idf","delta":{"format":"CP01","file":"firmware-mocap.cp01","size":329774,"sha256":"713b170cc6471cb9bf9a35f6c01a37b6b82b998f8ee75c270bfb27825e29e0ba","baseVersion":"v0.1.15-mocap","baseSize":1130720,"baseSha256":"6e71912b14173419efa82c1018427c724c543451ae72011e8e82837b1871da5a"}}
