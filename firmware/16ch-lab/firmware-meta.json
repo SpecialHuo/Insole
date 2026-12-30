@@ -1,1 +1,1 @@
-{"version":"v0.8.48-16ch","file":"firmware-lab.bin","size":1259872,"crc32":"73DC289A","hardware":"insole_16ch"}
+{"version":"v0.8.50-16ch","file":"firmware-lab.bin","size":1263264,"crc32":"41349F0A","sha256":"df82b71193e74f1131234cfce2148afc0bfd41328cff98ce1f83adf8f932610f","hardware":"insole_16ch","delta":{"format":"CP01","file":"firmware-lab.cp01","size":217,"sha256":"9d0b69ff5060c3f72564a7034875cceed930c0b4db85dd243bef3dbe01326621","baseVersion":"v0.8.49-16ch","baseSize":1263264,"baseSha256":"e1c198d2f43ad4c7f8ca260dde185cb51dd887e8d37ab213c0f9a8750ca4f71b"}}
